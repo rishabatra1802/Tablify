@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablify - Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <button id="backBtn" class="back-btn">← Back</button>
+            <h1 class="title">Settings</h1>
+            <div class="spacer"></div>
+        </div>
+
+        <!-- Settings Sections -->
+        <div class="settings-content">
+            
+            <!-- Group Threshold Section -->
+            <div class="settings-section">
+                <h2 class="section-title">Grouping Options</h2>
+                
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <label for="groupThreshold">Minimum Tabs per Group</label>
+                        <p class="setting-desc">Groups need at least this many tabs to be created</p>
+                    </div>
+                    <div class="setting-control">
+                        <input 
+                            type="number" 
+                            id="groupThreshold" 
+                            min="1" 
+                            max="10" 
+                            value="2"
+                            class="number-input"
+                        >
+                    </div>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <label for="autoCleanup">Auto-Cleanup Mode</label>
+                        <p class="setting-desc">Automatically remove duplicates on startup</p>
+                    </div>
+                    <div class="setting-control">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="autoCleanup">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Excluded Domains Section -->
+            <div class="settings-section">
+                <h2 class="section-title">Excluded Domains</h2>
+                <p class="section-desc">These domains won't be grouped</p>
+                
+                <div class="excluded-list" id="excludedList">
+                    <!-- Domains will be listed here -->
+                </div>
+
+                <div class="add-excluded">
+                    <input 
+                        type="text" 
+                        id="newDomain" 
+                        placeholder="Add domain (e.g., example.com)"
+                        class="domain-input"
+                    >
+                    <button id="addDomainBtn" class="btn-small">Add</button>
+                </div>
+            </div>
+
+            <!-- Data & Storage Section -->
+            <div class="settings-section">
+                <h2 class="section-title">Data & Storage</h2>
+                
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <label>Saved Sessions</label>
+                        <p class="setting-desc" id="sessionCount">0 sessions stored</p>
+                    </div>
+                    <div class="setting-control">
+                        <button id="clearSessionsBtn" class="btn-danger">Clear All</button>
+                    </div>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <label>Clear All Settings</label>
+                        <p class="setting-desc">Reset to default configuration</p>
+                    </div>
+                    <div class="setting-control">
+                        <button id="resetBtn" class="btn-danger">Reset</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div class="settings-section">
+                <h2 class="section-title">About</h2>
+                
+                <div class="about-item">
+                    <span class="about-label">Version:</span>
+                    <span class="about-value" id="versionText">1.0.0</span>
+                </div>
+                
+                <div class="about-item">
+                    <span class="about-label">License:</span>
+                    <span class="about-value">MIT</span>
+                </div>
+
+                <div class="about-item">
+                    <span class="about-label">Last Updated:</span>
+                    <span class="about-value" id="lastUpdated">March 2, 2026</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button id="saveBtn" class="btn btn-primary">Save Settings</button>
+            <button id="cancelBtn" class="btn btn-secondary">Cancel</button>
+        </div>
+
+        <!-- Status Message -->
+        <div id="statusMessage" class="status-message"></div>
+    </div>
+
+    <script src="settings.js"></script>
+</body>
+</html>

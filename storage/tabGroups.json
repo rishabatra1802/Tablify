@@ -1,0 +1,30 @@
+{
+  "savedSessions": [
+    {
+      "id": 1704067200000,
+      "timestamp": "2024-01-01T00:00:00Z",
+      "data": {
+        "groups": [
+          {
+            "domain": "github.com",
+            "tabCount": 3,
+            "tabs": [
+              {
+                "id": 1,
+                "title": "GitHub - Home",
+                "url": "https://github.com"
+              }
+            ]
+          }
+        ],
+        "totalTabs": 5,
+        "groupedAt": "2024-01-01T00:00:00Z"
+      }
+    }
+  ],
+  "stats": {
+    "totalGroupingSessions": 42,
+    "totalTabsGrouped": 312,
+    "totalTabsCleaned": 87
+  }
+}
